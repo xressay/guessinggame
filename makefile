@@ -1,3 +1,4 @@
+# Genere le README.md
 .PHONY: all clean README.md
 
 all: README.md
